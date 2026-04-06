@@ -1,0 +1,5 @@
+---
+# Allow cross-origin loading of scripts and styles (required for widget iframes)
+- pattern: '/**'
+  headers:
+    - Access-Control-Allow-Origin: "*"
